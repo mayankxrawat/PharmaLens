@@ -1,0 +1,11 @@
+Metric,Count,Action_Taken
+Total Raw Records,762,Loaded from raw_pharma_data.csv
+Duplicate Records Identified,12,Removed exact duplicate rows
+Missing Values Identified (Total Cells),20,"Units_Sold: 8, Sales_Rep: 6, Revenue: 6"
+Missing Sales_Representative Imputed,6,Filled with 'Unassigned'
+Invalid / Missing Units_Sold Removed,15,Dropped rows with NaN or <= 0 units
+Invalid / Missing Unit_Price Removed,0,Dropped rows with NaN or <= 0 price
+Invalid Dates Removed,0,Dropped unparseable dates
+Text Formatting Fixes,34,Trimmed spaces and standardized casing
+Revenue Calculations Fixed / Imputed,11,Recalculated as Units_Sold * Unit_Price
+Final Cleaned Record Count,735,Exported to cleaned_pharma_data.csv

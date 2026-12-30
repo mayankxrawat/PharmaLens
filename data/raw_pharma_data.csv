@@ -1,0 +1,763 @@
+Transaction_ID,Date,Product_Name,Therapeutic_Area,Region,Sales_Representative,Units_Sold,Unit_Price,Revenue
+TXN-1001,2025-11-24,OncoVex,Oncology,North America,Priya Nair,14.0,1250.0,17500.0
+TXN-1002,2025-04-25,ImmunoShield,Immunology,Asia-Pacific,,40.0,890.0,35600.0
+TXN-1003,2025-02-14,AeroBreathe,Respiratory,Europe,Elena Rostova,23.0,240.0,5520.0
+TXN-1004,2025-04-22,ImmunoShield,Immunology,Europe,Elena Rostova,41.0,890.0,36490.0
+TXN-1005,2025-04-12,AeroBreathe,Respiratory,Europe,Lucas Weber,48.0,240.0,11520.0
+TXN-1006,2025-01-04,ImmunoShield,Immunology,Asia-Pacific,Mei Lin,22.0,890.0,19580.0
+TXN-1007,2025-03-21,ImmunoShield,Immunology,Latin America,Mateo Silva,14.0,890.0,12460.0
+TXN-1008,2025-02-17,GlucoBalance,Diabetes,North America,Priya Nair,96.0,185.0,17760.0
+TXN-1009,2025-05-16,OncoVex,Oncology,Asia-Pacific,Arjun Mehta,8.0,1250.0,10000.0
+TXN-1010,2025-07-13,OncoVex,Oncology,Europe,Claire Moreau,23.0,1250.0,28750.0
+TXN-1011,2025-07-05,AeroBreathe,Respiratory,North America,Alex Morgan,19.0,240.0,4560.0
+TXN-1012,2025-12-05,ImmunoShield,Immunology,Asia-Pacific,Kenji Tanaka,26.0,890.0,23140.0
+TXN-1013,2025-02-21,GlucoBalance,Diabetes,North America,Daniel Brooks,68.0,185.0,12580.0
+TXN-1014,2025-03-25,CardioPulse,Cardiology,North America,Daniel Brooks,53.0,320.0,16960.0
+TXN-1015,2025-12-26,OncoVex,Oncology,Europe,Elena Rostova,26.0,1250.0,32500.0
+TXN-1016,2025-05-06,ImmunoShield,Immunology,Europe,Lucas Weber,43.0,890.0,38270.0
+TXN-1017,2025-04-23,CardioPulse,Cardiology,Asia-Pacific,Kenji Tanaka,47.0,320.0,15040.0
+TXN-1018,2025-01-17,CardioPulse,Cardiology,Europe,Elena Rostova,41.0,320.0,13120.0
+TXN-1019,2025-10-18,CardioPulse,Cardiology,North America,Priya Nair,77.0,320.0,24640.0
+TXN-1020,2025-11-26,GlucoBalance,Diabetes,North America,Alex Morgan,70.0,185.0,12950.0
+TXN-1021,2025-10-15,AeroBreathe,Respiratory,North America,Daniel Brooks,76.0,240.0,18240.0
+TXN-1022,2025-10-26,GlucoBalance,Diabetes,Europe,Elena Rostova,105.0,185.0,19425.0
+TXN-1023,2025-09-10,OncoVex,Oncology,Asia-Pacific,Kenji Tanaka,9.0,1250.0,11250.0
+TXN-1024,2025-11-18,ImmunoShield,Immunology,Asia-Pacific,Mei Lin,14.0,890.0,12460.0
+TXN-1025,2025-07-17,GlucoBalance,Diabetes,Europe,Lucas Weber,94.0,185.0,17390.0
+TXN-1026,2025-05-09,AeroBreathe,Respiratory,Latin America,Sofia Alvarez,29.0,240.0,6960.0
+TXN-1027,2025-12-16,AeroBreathe,Respiratory,Asia-Pacific,Arjun Mehta,70.0,240.0,16800.0
+TXN-1028,2025-02-27,CardioPulse,Cardiology,Europe,Lucas Weber,18.0,320.0,5760.0
+TXN-1029,2025-05-15,AeroBreathe,Respiratory,Asia-Pacific,Arjun Mehta,28.0,240.0,6720.0
+TXN-1030,2025-11-17,CardioPulse,Cardiology,Asia-Pacific,Arjun Mehta,51.0,320.0,16320.0
+TXN-1031,2025-03-20,CardioPulse,Cardiology,Asia-Pacific,Arjun Mehta,85.0,320.0,27200.0
+TXN-1032,2025-01-01,AeroBreathe,Respiratory,North America,Alex Morgan,26.0,240.0,6240.0
+TXN-1033,2025-07-05,CardioPulse,Cardiology,North America,Alex Morgan,89.0,320.0,28480.0
+TXN-1034,2025-02-10,OncoVex,Oncology,Asia-Pacific,Kenji Tanaka,26.0,1250.0,
+TXN-1035,2025-09-30,ImmunoShield,Immunology,North America,Priya Nair,45.0,890.0,40050.0
+TXN-1036,2025-03-26,CardioPulse,Cardiology,Europe,Claire Moreau,73.0,320.0,23360.0
+TXN-1037,2025-04-19,AeroBreathe,Respiratory,Asia-Pacific,Arjun Mehta,38.0,240.0,9120.0
+TXN-1038,2025-06-09,GlucoBalance,Diabetes,Latin America,Camila Torres,82.0,185.0,15170.0
+TXN-1039,2025-08-13,AeroBreathe,Respiratory,Europe,Elena Rostova,40.0,240.0,9600.0
+TXN-1040,2025-02-02,CardioPulse,Cardiology,North America,Daniel Brooks,44.0,320.0,14080.0
+TXN-1041,2025-10-29,ImmunoShield,Immunology,North America,Daniel Brooks,12.0,890.0,10680.0
+TXN-1042,2025-04-28,OncoVex,Oncology,Latin America,Mateo Silva,7.0,1250.0,8750.0
+TXN-1043,2025-09-21,ImmunoShield,Immunology,North America,Priya Nair,22.0,890.0,19580.0
+TXN-1044,2025-10-04,ImmunoShield,Immunology,Asia-Pacific,Arjun Mehta,48.0,890.0,42720.0
+TXN-1045,2025-08-31,ImmunoShield,Immunology,Asia-Pacific,Mei Lin,19.0,890.0,16910.0
+TXN-1046,2025-02-18,OncoVex,Oncology,Asia-Pacific,Mei Lin,16.0,1250.0,20000.0
+TXN-1047,2025-07-30,GlucoBalance,Diabetes,Latin America,Sofia Alvarez,113.0,185.0,20905.0
+TXN-1048,2025-12-01,OncoVex,Oncology,North America,Daniel Brooks,18.0,1250.0,22500.0
+TXN-1049,2025-02-25,ImmunoShield,Immunology,North America,Daniel Brooks,32.0,890.0,28480.0
+TXN-1050,2025-03-13,GlucoBalance,Diabetes,North America,Priya Nair,60.0,185.0,11100.0
+TXN-1051,2025-02-08,GlucoBalance,Diabetes,Asia-Pacific,Arjun Mehta,38.0,185.0,7030.0
+TXN-1052,2025-01-26,AeroBreathe,Respiratory,Asia-Pacific,Kenji Tanaka,40.0,240.0,9600.0
+TXN-1053,2025-03-27,GlucoBalance,Diabetes,Europe,Elena Rostova,79.0,185.0,14615.0
+TXN-1054,2025-01-31,ImmunoShield,Immunology,Europe,Lucas Weber,21.0,890.0,18690.0
+TXN-1055,2025-08-21,CardioPulse,Cardiology,Europe,Claire Moreau,86.0,320.0,27520.0
+TXN-1056,2025-12-05,GlucoBalance,Diabetes,North America,Priya Nair,68.0,185.0,12580.0
+TXN-1057,2025-01-30,AeroBreathe,Respiratory,Asia-Pacific,Kenji Tanaka,48.0,240.0,11520.0
+TXN-1058,2025-01-30,OncoVex,Oncology,Europe,Claire Moreau,30.0,1250.0,37500.0
+TXN-1059,2025-09-29,ImmunoShield,Immunology,North America,Daniel Brooks,14.0,890.0,12460.0
+TXN-1060,2025-04-06,OncoVex,Oncology,Europe,Claire Moreau,30.0,1250.0,37500.0
+TXN-1061,2025-05-01,GlucoBalance,Diabetes,North America,Daniel Brooks,61.0,185.0,11285.0
+TXN-1062,2025-10-24,AeroBreathe,Respiratory,North America,Alex Morgan,75.0,240.0,18000.0
+TXN-1063,2025-12-03,AeroBreathe,Respiratory,Europe,Lucas Weber,58.0,240.0,13920.0
+TXN-1064,2025-04-15,CardioPulse,Cardiology,North America,Priya Nair,34.0,320.0,10880.0
+TXN-1065,2025-12-10,CardioPulse,Cardiology,Europe,Elena Rostova,25.0,320.0,8000.0
+TXN-1066,2025-08-23,AeroBreathe,Respiratory,Latin America,Sofia Alvarez,23.0,240.0,5520.0
+TXN-1067,2025-10-03,ImmunoShield,Immunology,Europe,Elena Rostova,33.0,890.0,29370.0
+TXN-1068,2025-02-05,ImmunoShield,Immunology,Europe,Elena Rostova,32.0,890.0,28480.0
+TXN-1069,2025-10-06,CardioPulse,Cardiology,Europe,Claire Moreau,96.0,320.0,30720.0
+TXN-1070,2025-01-05,AeroBreathe,Respiratory,North America,Daniel Brooks,25.0,240.0,6000.0
+TXN-1071,2025-03-10,CardioPulse,Cardiology,North America,Alex Morgan,88.0,320.0,28160.0
+TXN-1072,2025-03-21,CardioPulse,Cardiology,North America,Alex Morgan,62.0,320.0,19840.0
+TXN-1073,2025-04-15,CardioPulse,Cardiology,Europe,Lucas Weber,25.0,320.0,8000.0
+TXN-1074,2025-02-17,GlucoBalance,Diabetes,Asia-Pacific,Kenji Tanaka,27.0,185.0,4995.0
+TXN-1075,2025-06-20,ImmunoShield,Immunology,Europe,Lucas Weber,19.0,890.0,16910.0
+TXN-1076,2025-08-15,AeroBreathe,Respiratory,Asia-Pacific,Arjun Mehta,15.0,240.0,3600.0
+TXN-1077,2025-02-27,OncoVex,Oncology,Latin America,Camila Torres,30.0,1250.0,37500.0
+TXN-1078,2025-03-18,AeroBreathe,Respiratory,North America,Priya Nair,83.0,240.0,19920.0
+TXN-1079,2025-03-17,GlucoBalance,Diabetes,North America,Priya Nair,74.0,185.0,13690.0
+TXN-1080,2025-01-21,CardioPulse,Cardiology,North America,Alex Morgan,29.0,320.0,9280.0
+TXN-1081,2025-07-01,AeroBreathe,Respiratory,Latin America,Mateo Silva,33.0,240.0,5940.0
+TXN-1082,2025-05-02,ImmunoShield,Immunology,Latin America,Sofia Alvarez,34.0,890.0,30260.0
+TXN-1083,2025-01-13,ImmunoShield,Immunology,Asia-Pacific,Mei Lin,30.0,890.0,26700.0
+TXN-1084,2025-12-09,ImmunoShield,Immunology,North America,Daniel Brooks,17.0,890.0,15130.0
+TXN-1085,2025-07-15,OncoVex,Oncology,Asia-Pacific,Kenji Tanaka,11.0,1250.0,13750.0
+TXN-1086,2025-08-24,CardioPulse,Cardiology,North America,Alex Morgan,45.0,320.0,14400.0
+TXN-1087,2025-01-13,ImmunoShield,Immunology,Europe,Lucas Weber,11.0,890.0,9790.0
+TXN-1088,2025-05-23,CardioPulse,Cardiology,Asia-Pacific,Mei Lin,88.0,320.0,28160.0
+TXN-1089,2025-06-19,OncoVex,Oncology,North America,Priya Nair,11.0,1250.0,13750.0
+TXN-1090,2025-10-25,CardioPulse,Cardiology,North America,Daniel Brooks,82.0,320.0,26240.0
+TXN-1091,2025-06-26,CardioPulse,Cardiology,Europe,Claire Moreau,36.0,320.0,11520.0
+TXN-1092,2025-07-17,AeroBreathe,Respiratory,North America,Alex Morgan,68.0,240.0,16320.0
+TXN-1093,2025-01-01,AeroBreathe,Respiratory,Latin America,Camila Torres,35.0,240.0,8400.0
+TXN-1094,2025-07-06,GlucoBalance,Diabetes,North America,Daniel Brooks,70.0,185.0,12950.0
+TXN-1095,2025-11-16,CardioPulse,Cardiology,Asia-Pacific,Kenji Tanaka,66.0,320.0,21120.0
+TXN-1096,2025-09-17,CardioPulse,Cardiology,Asia-Pacific,Mei Lin,75.0,320.0,24000.0
+TXN-1097,2025-12-23,CardioPulse,Cardiology,Europe,Elena Rostova,88.0,320.0,28160.0
+TXN-1098,2025-12-07,GlucoBalance,Diabetes,Asia-Pacific,Kenji Tanaka,130.0,185.0,24050.0
+TXN-1099,2025-10-19,CardioPulse,Cardiology,Europe,Elena Rostova,64.0,320.0,20480.0
+TXN-1100,2025-05-27,ImmunoShield,Immunology,Europe,Claire Moreau,28.0,890.0,24920.0
+TXN-1101,2025-08-27,GlucoBalance,Diabetes,Europe,Elena Rostova,89.0,185.0,16465.0
+TXN-1102,2025-08-31,ImmunoShield,Immunology,Asia-Pacific,Mei Lin,38.0,890.0,33820.0
+TXN-1103,2025-12-06,AeroBreathe,Respiratory,North America,Alex Morgan,65.0,240.0,15600.0
+TXN-1104,2025-04-26,ImmunoShield,immunology  ,North America,  alex morgan,22.0,890.0,19580.0
+TXN-1105,2025-09-01,AeroBreathe,Respiratory,Asia-Pacific,Kenji Tanaka,77.0,240.0,18480.0
+TXN-1106,2025-08-01,AeroBreathe,Respiratory,North America,Daniel Brooks,60.0,240.0,14400.0
+TXN-1107,2025-09-11,GlucoBalance,Diabetes,North America,Daniel Brooks,-10.0,185.0,22940.0
+TXN-1108,2025-01-03,OncoVex,Oncology,Asia-Pacific,Kenji Tanaka,9.0,1250.0,11250.0
+TXN-1109,2025-12-23,AeroBreathe,Respiratory,Europe,Claire Moreau,55.0,240.0,13200.0
+TXN-1110,2025-03-04,GlucoBalance,Diabetes,North America,Priya Nair,113.0,185.0,20905.0
+TXN-1111,2025-09-29,AeroBreathe,Respiratory,Europe,Lucas Weber,83.0,240.0,19920.0
+TXN-1112,2025-08-07,AeroBreathe,Respiratory,Europe,Elena Rostova,70.0,240.0,16800.0
+TXN-1113,2025-08-19,CardioPulse,Cardiology,Asia-Pacific,Arjun Mehta,52.0,320.0,16640.0
+TXN-1114,2025-09-24,GlucoBalance,Diabetes,Europe,Lucas Weber,90.0,185.0,16650.0
+TXN-1115,2025-02-09,CardioPulse,Cardiology,North America,Priya Nair,54.0,320.0,17280.0
+TXN-1116,2025-10-04,OncoVex,Oncology,North America,Alex Morgan,19.0,1250.0,23750.0
+TXN-1117,2025-12-22,ImmunoShield,Immunology,Asia-Pacific,Kenji Tanaka,41.0,890.0,36490.0
+TXN-1118,2025-07-28,CardioPulse,Cardiology,Europe,Lucas Weber,26.0,320.0,8320.0
+TXN-1119,2025-04-16,GlucoBalance,Diabetes,Europe,Claire Moreau,113.0,185.0,20905.0
+TXN-1120,2025-01-11,AeroBreathe,Respiratory,Europe,Elena Rostova,53.0,240.0,12720.0
+TXN-1121,2025-06-02,GlucoBalance,Diabetes,Asia-Pacific,Mei Lin,104.0,185.0,19240.0
+TXN-1122,2025-10-07,AeroBreathe,Respiratory,Latin America,Mateo Silva,47.0,240.0,11280.0
+TXN-1123,2025-05-20,GlucoBalance,Diabetes,Europe,Lucas Weber,73.0,185.0,13505.0
+TXN-1124,2025-12-09,GlucoBalance,Diabetes,Asia-Pacific,Mei Lin,55.0,185.0,10175.0
+TXN-1125,2025-11-15,AeroBreathe,Respiratory,North America,Priya Nair,21.0,240.0,5040.0
+TXN-1126,2025-02-12,GlucoBalance,Diabetes,North America,Priya Nair,48.0,185.0,8880.0
+TXN-1127,2025-01-26,CardioPulse,Cardiology,Europe,Elena Rostova,69.0,320.0,22080.0
+TXN-1128,2025-06-17,CardioPulse,Cardiology,Asia-Pacific,Mei Lin,58.0,320.0,18560.0
+TXN-1129,2025-08-04,CardioPulse,Cardiology,Asia-Pacific,Mei Lin,21.0,320.0,6720.0
+TXN-1130,2025-10-04,OncoVex,Oncology,Latin America,Mateo Silva,13.0,1250.0,16250.0
+TXN-1131,2025-11-29,OncoVex,Oncology,Asia-Pacific,Arjun Mehta,,1250.0,8750.0
+TXN-1132,2025-01-16,ImmunoShield,Immunology,North America,Alex Morgan,15.0,890.0,13350.0
+TXN-1133,2025-05-03,ImmunoShield,Immunology,Europe,Elena Rostova,44.0,890.0,39160.0
+TXN-1134,2025-04-22,GlucoBalance,Diabetes,Asia-Pacific,Mei Lin,48.0,185.0,8880.0
+TXN-1135,2025-11-07,AeroBreathe,Respiratory,Latin America,Camila Torres,33.0,240.0,7920.0
+TXN-1136,2025-03-25,CardioPulse,Cardiology,North America,Alex Morgan,58.0,320.0,18560.0
+TXN-1137,2025-10-22,GlucoBalance,Diabetes,Europe,Claire Moreau,61.0,185.0,11285.0
+TXN-1138,2025-02-08,AeroBreathe,Respiratory,Asia-Pacific,Arjun Mehta,41.0,240.0,9840.0
+TXN-1139,2025-02-22,CardioPulse,Cardiology,Asia-Pacific,Arjun Mehta,32.0,320.0,10240.0
+TXN-1140,2025-10-17,OncoVex,Oncology, north america ,Priya Nair,29.0,1250.0,36250.0
+TXN-1141,2025-07-09,OncoVex,Oncology,Europe,Lucas Weber,5.0,1250.0,6250.0
+TXN-1142,2025-08-04,GlucoBalance,Diabetes,North America,Priya Nair,104.0,185.0,19240.0
+TXN-1143,2025-08-24,ImmunoShield,Immunology,Europe,Claire Moreau,39.0,890.0,34710.0
+TXN-1144,2025-11-30,CardioPulse,Cardiology,Europe,Claire Moreau,92.0,320.0,29440.0
+TXN-1145,2025-08-27,GlucoBalance,Diabetes,Asia-Pacific,Arjun Mehta,60.0,185.0,11100.0
+TXN-1146,2025-06-15,ImmunoShield,Immunology,Asia-Pacific,Kenji Tanaka,0.0,890.0,23140.0
+TXN-1147,2025-08-19,ImmunoShield,Immunology,Asia-Pacific,Arjun Mehta,30.0,890.0,26700.0
+TXN-1148,2025-06-22,OncoVex,Oncology,Europe,Lucas Weber,11.0,1250.0,13750.0
+TXN-1149,2025-09-07,ImmunoShield,Immunology,North America,Priya Nair,30.0,890.0,26700.0
+TXN-1150,2025-05-24,AeroBreathe,Respiratory,Asia-Pacific,Mei Lin,16.0,240.0,3840.0
+TXN-1151,2025-09-22,ImmunoShield,Immunology,North America,Daniel Brooks,36.0,890.0,32040.0
+TXN-1152,2025-09-08,AeroBreathe,Respiratory,Asia-Pacific,Arjun Mehta,79.0,240.0,18960.0
+TXN-1153,2025-11-27,GlucoBalance,Diabetes,Europe,Elena Rostova,47.0,185.0,8695.0
+TXN-1154,2025-05-31,ImmunoShield,Immunology,Europe,Elena Rostova,27.0,890.0,24030.0
+TXN-1155,2025-12-06,AeroBreathe,Respiratory,Europe,Claire Moreau,98.0,240.0,23520.0
+TXN-1156,2025-06-26,GlucoBalance,Diabetes,Latin America,Camila Torres,76.0,185.0,14060.0
+TXN-1157,2025-06-30,GlucoBalance,Diabetes,North America,Priya Nair,63.0,185.0,11655.0
+TXN-1158,2025-03-03,ImmunoShield,Immunology,North America,Daniel Brooks,41.0,890.0,36490.0
+TXN-1159,2025-12-20,ImmunoShield,Immunology,North America,Daniel Brooks,46.0,890.0,40940.0
+TXN-1160,2025-05-22,AeroBreathe,Respiratory,Latin America,Camila Torres,51.0,240.0,12240.0
+TXN-1161,2025-02-21,ImmunoShield,Immunology,North America,Priya Nair,17.0,890.0,15130.0
+TXN-1162,2025-06-04,  oncovex ,Oncology,ASIA-PACIFIC,Kenji Tanaka,14.0,1250.0,17500.0
+TXN-1163,2025-01-24,OncoVex,Oncology,Europe,Claire Moreau,31.0,1250.0,38750.0
+TXN-1164,2025-03-06,GlucoBalance,Diabetes,North America,Alex Morgan,101.0,185.0,18685.0
+TXN-1165,2025-05-26,GlucoBalance,Diabetes,Europe,Lucas Weber,53.0,185.0,9805.0
+TXN-1166,2025-01-27,CardioPulse,Cardiology,Latin America,Mateo Silva,30.0,320.0,9600.0
+TXN-1167,2025-02-03,GlucoBalance,Diabetes,Europe,Claire Moreau,99.0,185.0,18315.0
+TXN-1168,2025-12-18,OncoVex,Oncology,North America,Daniel Brooks,42.0,1250.0,52500.0
+TXN-1169,2025-06-05,OncoVex,Oncology,Latin America,Sofia Alvarez,23.0,1250.0,28750.0
+TXN-1170,2025-08-02,AeroBreathe,Respiratory,Europe,Claire Moreau,40.0,240.0,9600.0
+TXN-1171,2025-09-25,GlucoBalance,Diabetes,Europe,Lucas Weber,71.0,185.0,13135.0
+TXN-1172,2025-10-29,GlucoBalance,Diabetes,North America,Daniel Brooks,41.0,185.0,7585.0
+TXN-1173,2025-11-09,OncoVex,Oncology,Latin America,Sofia Alvarez,28.0,1250.0,35000.0
+TXN-1174,2025-04-19,CardioPulse,Cardiology,Asia-Pacific,Kenji Tanaka,48.0,320.0,15360.0
+TXN-1175,2025-03-30,AeroBreathe,Respiratory,North America,Alex Morgan,66.0,240.0,15840.0
+TXN-1176,2025-08-19,AeroBreathe,Respiratory,Europe,Elena Rostova,41.0,240.0,7380.0
+TXN-1177,2025-05-28,CardioPulse,Cardiology,Asia-Pacific,Mei Lin,29.0,320.0,9280.0
+TXN-1178,2025-12-18,ImmunoShield,Immunology,Latin America,Camila Torres,54.0,890.0,48060.0
+TXN-1179,2025-12-05,ImmunoShield,immunology  ,Europe,  claire moreau,26.0,890.0,23140.0
+TXN-1180,2025-11-28,ImmunoShield,Immunology,Latin America,Sofia Alvarez,,890.0,12460.0
+TXN-1181,2025-01-31,ImmunoShield,Immunology,Asia-Pacific,Arjun Mehta,39.0,890.0,34710.0
+TXN-1182,2025-05-28,GlucoBalance,Diabetes,North America,,68.0,185.0,12580.0
+TXN-1183,2025-12-25,GlucoBalance,Diabetes,Latin America,Camila Torres,119.0,185.0,22015.0
+TXN-1184,2025-09-10,GlucoBalance,Diabetes,North America,Alex Morgan,89.0,185.0,16465.0
+TXN-1185,2025-06-15,AeroBreathe,Respiratory,North America,Alex Morgan,47.0,240.0,11280.0
+TXN-1186,2025-12-12,AeroBreathe,Respiratory,Europe,Elena Rostova,59.0,240.0,14160.0
+TXN-1187,2025-10-23,OncoVex,Oncology,Asia-Pacific,Kenji Tanaka,22.0,1250.0,
+TXN-1188,2025-09-23,GlucoBalance,Diabetes,Latin America,Sofia Alvarez,109.0,185.0,20165.0
+TXN-1189,2025-08-12,GlucoBalance,Diabetes,Latin America,Mateo Silva,70.0,185.0,12950.0
+TXN-1190,2025-07-29,CardioPulse,Cardiology,North America,Alex Morgan,39.0,320.0,12480.0
+TXN-1191,2025-06-18,GlucoBalance,Diabetes,Asia-Pacific,Mei Lin,121.0,185.0,22385.0
+TXN-1192,2025-07-25,AeroBreathe,Respiratory,North America,Alex Morgan,53.0,240.0,12720.0
+TXN-1193,2025-05-10,CardioPulse,Cardiology,North America,Priya Nair,85.0,320.0,27200.0
+TXN-1194,2025-01-01,AeroBreathe,Respiratory,Europe,Elena Rostova,34.0,240.0,8160.0
+TXN-1195,2025-09-23,CardioPulse,Cardiology,Europe,Lucas Weber,80.0,320.0,25600.0
+TXN-1196,2025-01-27,ImmunoShield,Immunology,North America,Alex Morgan,23.0,890.0,20470.0
+TXN-1197,2025-08-13,GlucoBalance,Diabetes,North America,Daniel Brooks,101.0,185.0,18685.0
+TXN-1198,2025-05-03,ImmunoShield,Immunology,North America,Alex Morgan,43.0,890.0,38270.0
+TXN-1199,2025-07-28,OncoVex,Oncology,North America,Alex Morgan,18.0,1250.0,22500.0
+TXN-1200,2025-03-02,ImmunoShield,Immunology,Europe,Claire Moreau,25.0,890.0,22250.0
+TXN-1201,2025-09-18,CardioPulse,Cardiology,Europe,Lucas Weber,84.0,320.0,26880.0
+TXN-1202,2025-05-05,GlucoBalance,Diabetes,Europe,Lucas Weber,54.0,185.0,9990.0
+TXN-1203,2025-11-03,AeroBreathe,Respiratory,Asia-Pacific,Kenji Tanaka,26.0,240.0,6240.0
+TXN-1204,2025-05-22,GlucoBalance,Diabetes,North America,Daniel Brooks,64.0,185.0,11840.0
+TXN-1205,2025-01-02,CardioPulse,Cardiology,Asia-Pacific,Arjun Mehta,83.0,320.0,26560.0
+TXN-1206,2025-12-04,GlucoBalance,Diabetes,Latin America,Mateo Silva,118.0,185.0,21830.0
+TXN-1207,2025-09-05,CardioPulse,Cardiology,North America,Daniel Brooks,71.0,320.0,22720.0
+TXN-1208,2025-08-22,CardioPulse,Cardiology,Latin America,Camila Torres,47.0,320.0,15040.0
+TXN-1209,2025-10-20,GlucoBalance,Diabetes,North America,Priya Nair,38.0,185.0,7030.0
+TXN-1210,2025-06-12,GlucoBalance,Diabetes,Asia-Pacific,Mei Lin,84.0,185.0,15540.0
+TXN-1211,2025-12-06,ImmunoShield,Immunology,Europe,Elena Rostova,19.0,890.0,16910.0
+TXN-1212,2025-09-15,AeroBreathe,Respiratory,North America,Alex Morgan,75.0,240.0,18000.0
+TXN-1213,2025-02-21,AeroBreathe,Respiratory,Latin America,Sofia Alvarez,30.0,240.0,7200.0
+TXN-1214,2025-07-29,ImmunoShield,Immunology,North America,Priya Nair,28.0,890.0,24920.0
+TXN-1215,2025-11-16,GlucoBalance,Diabetes,Asia-Pacific,Mei Lin,132.0,185.0,24420.0
+TXN-1216,2025-10-01,GlucoBalance,Diabetes,Latin America,Camila Torres,133.0,185.0,24605.0
+TXN-1217,2025-09-07,AeroBreathe,Respiratory,North America,Alex Morgan,47.0,240.0,11280.0
+TXN-1218,2025-11-20,CardioPulse,Cardiology,Latin America,Camila Torres,35.0,320.0,11200.0
+TXN-1219,2025-08-11,OncoVex,Oncology,Asia-Pacific,Arjun Mehta,30.0,1250.0,37500.0
+TXN-1220,2025-02-21,GlucoBalance,Diabetes,North America,Priya Nair,30.0,185.0,5550.0
+TXN-1221,2025-01-24,CardioPulse,Cardiology,Asia-Pacific,Mei Lin,57.0,320.0,18240.0
+TXN-1222,2025-07-11,GlucoBalance,Diabetes,North America,Daniel Brooks,80.0,185.0,14800.0
+TXN-1223,2025-10-17,ImmunoShield,Immunology,North America,Alex Morgan,35.0,890.0,31150.0
+TXN-1224,2025-11-14,ImmunoShield,Immunology,Europe,Claire Moreau,19.0,890.0,16910.0
+TXN-1225,2025-04-29,GlucoBalance,Diabetes,Europe,Lucas Weber,59.0,185.0,10915.0
+TXN-1226,2025-12-08,OncoVex,Oncology,Latin America,Mateo Silva,40.0,1250.0,50000.0
+TXN-1227,2025-05-28,AeroBreathe,Respiratory,North America,Priya Nair,59.0,240.0,14160.0
+TXN-1228,2025-10-28,CardioPulse,Cardiology,Europe,Lucas Weber,57.0,320.0,18240.0
+TXN-1229,2025-08-22,CardioPulse,cardiology  ,North America,  priya nair,-10.0,320.0,24320.0
+TXN-1230,2025-02-24,ImmunoShield,Immunology,Europe,Lucas Weber,40.0,890.0,35600.0
+TXN-1231,2025-06-01,CardioPulse,Cardiology,North America,Daniel Brooks,74.0,320.0,23680.0
+TXN-1232,2025-05-21,OncoVex,Oncology,Europe,Claire Moreau,29.0,1250.0,36250.0
+TXN-1233,2025-01-26,AeroBreathe,Respiratory,Asia-Pacific,Mei Lin,39.0,240.0,9360.0
+TXN-1234,2025-11-07,CardioPulse,Cardiology,North America,Alex Morgan,59.0,320.0,18880.0
+TXN-1235,2025-12-14,ImmunoShield,Immunology,Europe,Claire Moreau,12.0,890.0,10680.0
+TXN-1236,2025-06-08,GlucoBalance,Diabetes,North America,Priya Nair,130.0,185.0,24050.0
+TXN-1237,2025-03-09,OncoVex,Oncology,Latin America,Mateo Silva,27.0,1250.0,33750.0
+TXN-1238,2025-08-01,ImmunoShield,Immunology,North America,Daniel Brooks,29.0,890.0,25810.0
+TXN-1239,2025-09-29,AeroBreathe,Respiratory,Latin America,Sofia Alvarez,49.0,240.0,11760.0
+TXN-1240,2025-09-04,CardioPulse,Cardiology,Asia-Pacific,Mei Lin,36.0,320.0,11520.0
+TXN-1241,2025-08-28,OncoVex,Oncology,North America,Alex Morgan,30.0,1250.0,37500.0
+TXN-1242,2025-12-13,GlucoBalance,Diabetes,Latin America,Camila Torres,91.0,185.0,16835.0
+TXN-1243,2025-02-16,GlucoBalance,Diabetes,North America,Daniel Brooks,40.0,185.0,7400.0
+TXN-1244,2025-08-21,CardioPulse,Cardiology,Asia-Pacific,Arjun Mehta,50.0,320.0,16000.0
+TXN-1245,2025-10-27,GlucoBalance,Diabetes,Asia-Pacific,Mei Lin,47.0,185.0,8695.0
+TXN-1246,2025-12-12,ImmunoShield,Immunology,Europe,Claire Moreau,52.0,890.0,46280.0
+TXN-1247,2025-06-17,AeroBreathe,Respiratory,North America,Alex Morgan,78.0,240.0,18720.0
+TXN-1248,2025-12-25,CardioPulse,Cardiology,Asia-Pacific,Kenji Tanaka,44.0,320.0,14080.0
+TXN-1249,2025-01-24,OncoVex,Oncology,North America,Priya Nair,7.0,1250.0,8750.0
+TXN-1250,2025-02-19,ImmunoShield,Immunology,Latin America,Sofia Alvarez,29.0,890.0,25810.0
+TXN-1251,2025-08-21,CardioPulse,Cardiology,Asia-Pacific,Arjun Mehta,84.0,320.0,20160.0
+TXN-1252,2025-08-03,AeroBreathe,Respiratory,Asia-Pacific,Kenji Tanaka,64.0,240.0,15360.0
+TXN-1253,2025-12-02,OncoVex,Oncology,Asia-Pacific,Arjun Mehta,22.0,1250.0,27500.0
+TXN-1254,2025-05-24,OncoVex,Oncology,Asia-Pacific,Kenji Tanaka,19.0,1250.0,23750.0
+TXN-1255,2025-08-16,ImmunoShield,Immunology,Asia-Pacific,Kenji Tanaka,29.0,890.0,25810.0
+TXN-1256,2025-10-06,CardioPulse,Cardiology,North America,Priya Nair,48.0,320.0,15360.0
+TXN-1257,2025-03-04,GlucoBalance,Diabetes,North America,Alex Morgan,110.0,185.0,20350.0
+TXN-1258,2025-11-24,AeroBreathe,Respiratory,Latin America,Sofia Alvarez,65.0,240.0,15600.0
+TXN-1259,2025-05-05,ImmunoShield,Immunology,Asia-Pacific,Kenji Tanaka,12.0,890.0,10680.0
+TXN-1260,2025-10-11,ImmunoShield,Immunology,Europe,Elena Rostova,32.0,890.0,28480.0
+TXN-1261,2025-03-17,AeroBreathe,Respiratory,North America,Alex Morgan,30.0,240.0,7200.0
+TXN-1262,2025-10-04,CardioPulse,Cardiology,Asia-Pacific,Kenji Tanaka,25.0,320.0,8000.0
+TXN-1263,2025-03-09,OncoVex,Oncology,North America,Alex Morgan,23.0,1250.0,28750.0
+TXN-1264,2025-06-15,OncoVex,Oncology,North America,Alex Morgan,10.0,1250.0,12500.0
+TXN-1265,2025-08-04,AeroBreathe,Respiratory,North America,Alex Morgan,70.0,240.0,16800.0
+TXN-1266,2025-08-18,CardioPulse,Cardiology,Europe,Elena Rostova,72.0,320.0,23040.0
+TXN-1267,2025-09-15,ImmunoShield,Immunology,Latin America,Sofia Alvarez,43.0,890.0,38270.0
+TXN-1268,2025-06-04,GlucoBalance,Diabetes,Asia-Pacific,Kenji Tanaka,39.0,185.0,7215.0
+TXN-1269,2025-09-03,GlucoBalance,Diabetes,Europe,Elena Rostova,97.0,185.0,17945.0
+TXN-1270,2025-12-31,GlucoBalance,Diabetes,North America,Alex Morgan,85.0,185.0,15725.0
+TXN-1271,2025-11-08,ImmunoShield,Immunology,North America,Priya Nair,51.0,890.0,45390.0
+TXN-1272,2025-10-08,CardioPulse,Cardiology,Europe,Claire Moreau,96.0,320.0,30720.0
+TXN-1273,2025-05-31,GlucoBalance,Diabetes,Europe,Lucas Weber,42.0,185.0,7770.0
+TXN-1274,2025-12-26,OncoVex,Oncology,Asia-Pacific,Arjun Mehta,40.0,1250.0,50000.0
+TXN-1275,2025-10-10,ImmunoShield,Immunology,Europe,Elena Rostova,37.0,890.0,32930.0
+TXN-1276,2025-06-23,GlucoBalance,Diabetes,Europe,Claire Moreau,45.0,185.0,8325.0
+TXN-1277,2025-06-10,GlucoBalance,Diabetes,North America,Priya Nair,82.0,185.0,15170.0
+TXN-1278,2025-03-20,GlucoBalance,Diabetes,North America,Alex Morgan,40.0,185.0,7400.0
+TXN-1279,2025-08-10,OncoVex,Oncology,Asia-Pacific,Mei Lin,28.0,1250.0,35000.0
+TXN-1280,2025-03-08,AeroBreathe,Respiratory,North America,Daniel Brooks,56.0,240.0,13440.0
+TXN-1281,2025-12-10,OncoVex,Oncology,Europe,Claire Moreau,42.0,1250.0,52500.0
+TXN-1282,2025-08-05,OncoVex,Oncology,Latin America,Camila Torres,13.0,1250.0,16250.0
+TXN-1283,2025-06-30,OncoVex,Oncology,Europe,Elena Rostova,10.0,1250.0,12500.0
+TXN-1284,2025-12-03,GlucoBalance,Diabetes,North America,Alex Morgan,89.0,185.0,16465.0
+TXN-1285,2025-10-12,CardioPulse,Cardiology,North America,Priya Nair,102.0,320.0,32640.0
+TXN-1286,2025-04-26,GlucoBalance,Diabetes,Asia-Pacific,Arjun Mehta,103.0,185.0,19055.0
+TXN-1287,2025-12-12,AeroBreathe,Respiratory,North America,Daniel Brooks,59.0,240.0,14160.0
+TXN-1288,2025-01-15,ImmunoShield,Immunology,North America,Priya Nair,26.0,890.0,23140.0
+TXN-1289,2025-06-29,OncoVex,Oncology,North America,Alex Morgan,24.0,1250.0,30000.0
+TXN-1290,2025-12-03,GlucoBalance,Diabetes,North America,Daniel Brooks,133.0,185.0,24605.0
+TXN-1291,2025-01-16,OncoVex,Oncology,Asia-Pacific,Kenji Tanaka,15.0,1250.0,18750.0
+TXN-1292,2025-08-03,GlucoBalance,Diabetes,North America,Priya Nair,65.0,185.0,12025.0
+TXN-1293,2025-06-16,AeroBreathe,Respiratory,Europe,Elena Rostova,36.0,240.0,8640.0
+TXN-1294,2025-03-22,AeroBreathe,Respiratory,North America,Alex Morgan,48.0,240.0,11520.0
+TXN-1295,2025-08-15,GlucoBalance,Diabetes,Europe,Lucas Weber,78.0,185.0,14430.0
+TXN-1296,2025-05-20,ImmunoShield,Immunology,Asia-Pacific,Kenji Tanaka,30.0,890.0,26700.0
+TXN-1297,2025-08-09,OncoVex,Oncology,North America,Daniel Brooks,22.0,1250.0,27500.0
+TXN-1298,2025-09-07,AeroBreathe,Respiratory,Asia-Pacific,Kenji Tanaka,45.0,240.0,10800.0
+TXN-1299,2025-07-22,AeroBreathe,Respiratory,North America,Alex Morgan,51.0,240.0,12240.0
+TXN-1300,2025-04-19,ImmunoShield,Immunology,Asia-Pacific,Mei Lin,27.0,890.0,24030.0
+TXN-1301,2025-03-03,OncoVex,Oncology,Europe,Lucas Weber,10.0,1250.0,12500.0
+TXN-1302,2025-03-08,GlucoBalance,Diabetes,Europe,Elena Rostova,,185.0,17020.0
+TXN-1303,2025-10-14,CardioPulse,Cardiology,North America,Daniel Brooks,28.0,320.0,8960.0
+TXN-1304,2025-08-12,OncoVex,Oncology,Europe,Elena Rostova,30.0,1250.0,37500.0
+TXN-1305,2025-06-10,AeroBreathe,Respiratory,Europe,Lucas Weber,72.0,240.0,17280.0
+TXN-1306,2025-05-29,OncoVex,Oncology,Europe,Lucas Weber,10.0,1250.0,12500.0
+TXN-1307,2025-11-13,GlucoBalance,Diabetes,Asia-Pacific,Mei Lin,47.0,185.0,8695.0
+TXN-1308,2025-08-12,OncoVex,Oncology,North America,Daniel Brooks,16.0,1250.0,20000.0
+TXN-1309,2025-09-26,OncoVex,Oncology,Europe,Lucas Weber,29.0,1250.0,36250.0
+TXN-1310,2025-06-23,  immunoshield ,Immunology,NORTH AMERICA,Alex Morgan,13.0,890.0,11570.0
+TXN-1311,2025-09-19,OncoVex,Oncology,Europe,Elena Rostova,35.0,1250.0,43750.0
+TXN-1312,2025-06-28,CardioPulse,Cardiology,Asia-Pacific,Arjun Mehta,40.0,320.0,12800.0
+TXN-1313,2025-05-01,OncoVex,Oncology,North America,Alex Morgan,10.0,1250.0,12500.0
+TXN-1314,2025-11-05,ImmunoShield,Immunology,Asia-Pacific,Arjun Mehta,14.0,890.0,12460.0
+TXN-1315,2025-04-01,GlucoBalance,Diabetes,Europe,Claire Moreau,,185.0,22385.0
+TXN-1316,2025-10-24,GlucoBalance,Diabetes,Asia-Pacific,Arjun Mehta,123.0,185.0,22755.0
+TXN-1317,2025-11-22,AeroBreathe,Respiratory,North America,Daniel Brooks,63.0,240.0,15120.0
+TXN-1318,2025-03-19,GlucoBalance,Diabetes,North America,Priya Nair,108.0,185.0,19980.0
+TXN-1319,2025-06-05,CardioPulse,Cardiology,Europe,Lucas Weber,89.0,320.0,28480.0
+TXN-1320,2025-02-07,CardioPulse,Cardiology,Europe,Elena Rostova,24.0,320.0,7680.0
+TXN-1321,2025-07-08,CardioPulse,Cardiology,North America,Alex Morgan,81.0,320.0,25920.0
+TXN-1322,2025-07-16,GlucoBalance,Diabetes,Europe,Claire Moreau,34.0,185.0,6290.0
+TXN-1323,2025-08-19,AeroBreathe,Respiratory,Asia-Pacific,Mei Lin,70.0,240.0,16800.0
+TXN-1324,2025-09-14,ImmunoShield,Immunology,Latin America,Mateo Silva,15.0,890.0,13350.0
+TXN-1325,2025-06-25,  oncovex ,Oncology,EUROPE,Elena Rostova,6.0,1250.0,7500.0
+TXN-1326,2025-05-07,GlucoBalance,Diabetes,Latin America,Camila Torres,96.0,185.0,
+TXN-1327,2025-11-09,ImmunoShield,Immunology,Europe,Lucas Weber,36.0,890.0,32040.0
+TXN-1328,2025-07-29,CardioPulse,Cardiology,Asia-Pacific,Kenji Tanaka,60.0,320.0,19200.0
+TXN-1329,2025-02-03,CardioPulse,Cardiology,North America,Daniel Brooks,62.0,320.0,19840.0
+TXN-1330,2025-05-26,CardioPulse,Cardiology,Asia-Pacific,Arjun Mehta,39.0,320.0,12480.0
+TXN-1331,2025-06-20,OncoVex,oncology  ,Europe,  elena rostova,36.0,1250.0,45000.0
+TXN-1332,2025-06-29,CardioPulse,Cardiology,Latin America,Camila Torres,74.0,320.0,23680.0
+TXN-1333,2025-03-08,AeroBreathe,Respiratory,Asia-Pacific,Kenji Tanaka,53.0,240.0,12720.0
+TXN-1334,2025-10-14,GlucoBalance,Diabetes,Asia-Pacific,Mei Lin,51.0,185.0,9435.0
+TXN-1335,2025-12-10,AeroBreathe,Respiratory,North America,Daniel Brooks,83.0,240.0,19920.0
+TXN-1336,2025-09-18,CardioPulse,Cardiology,North America,Priya Nair,45.0,320.0,14400.0
+TXN-1337,2025-04-20,CardioPulse,Cardiology,Latin America,Mateo Silva,42.0,320.0,13440.0
+TXN-1338,2025-04-26,ImmunoShield,Immunology,North America,Priya Nair,13.0,890.0,8677.5
+TXN-1339,2025-09-17,AeroBreathe,Respiratory,Asia-Pacific,Arjun Mehta,20.0,240.0,4800.0
+TXN-1340,2025-12-05,CardioPulse,Cardiology,Latin America,Camila Torres,43.0,320.0,13760.0
+TXN-1341,2025-11-02,GlucoBalance,Diabetes,North America,Alex Morgan,135.0,185.0,24975.0
+TXN-1342,2025-11-16,ImmunoShield,Immunology,Asia-Pacific,Kenji Tanaka,39.0,890.0,34710.0
+TXN-1343,2025-07-06,ImmunoShield,Immunology,Latin America,Camila Torres,25.0,890.0,22250.0
+TXN-1344,2025-08-18,ImmunoShield,Immunology,Europe,Lucas Weber,0.0,890.0,32040.0
+TXN-1345,2025-04-10,CardioPulse,Cardiology, asia-pacific ,Arjun Mehta,72.0,320.0,23040.0
+TXN-1346,2025-08-25,CardioPulse,Cardiology,Asia-Pacific,Arjun Mehta,82.0,320.0,26240.0
+TXN-1347,2025-08-03,ImmunoShield,Immunology,Asia-Pacific,Arjun Mehta,15.0,890.0,13350.0
+TXN-1348,2025-05-09,OncoVex,Oncology,Asia-Pacific,Mei Lin,22.0,1250.0,27500.0
+TXN-1349,2025-02-22,AeroBreathe,Respiratory,Asia-Pacific,Mei Lin,22.0,240.0,5280.0
+TXN-1350,2025-03-24,CardioPulse,Cardiology,Europe,Claire Moreau,37.0,320.0,11840.0
+TXN-1351,2025-08-12,OncoVex,Oncology,Latin America,Sofia Alvarez,29.0,1250.0,36250.0
+TXN-1352,2025-08-19,CardioPulse,Cardiology,Latin America,Mateo Silva,24.0,320.0,7680.0
+TXN-1353,2025-07-22,AeroBreathe,Respiratory,Europe,Lucas Weber,24.0,240.0,5760.0
+TXN-1354,2025-07-11,ImmunoShield,Immunology,North America,Alex Morgan,28.0,890.0,24920.0
+TXN-1355,2025-03-16,ImmunoShield,Immunology,North America,Priya Nair,16.0,890.0,14240.0
+TXN-1356,2025-12-28,GlucoBalance,Diabetes,Europe,Elena Rostova,48.0,185.0,8880.0
+TXN-1357,2025-01-10,CardioPulse,Cardiology,North America,Alex Morgan,79.0,320.0,25280.0
+TXN-1358,2025-11-08,AeroBreathe,Respiratory,Europe,Lucas Weber,51.0,240.0,12240.0
+TXN-1359,2025-06-04,OncoVex,Oncology,North America,Priya Nair,26.0,1250.0,32500.0
+TXN-1360,2025-11-15,GlucoBalance,Diabetes,North America,Priya Nair,121.0,185.0,22385.0
+TXN-1361,2025-10-02,OncoVex,Oncology,Europe,Claire Moreau,13.0,1250.0,16250.0
+TXN-1362,2025-03-15,CardioPulse,Cardiology,Europe,Claire Moreau,64.0,320.0,20480.0
+TXN-1363,2025-05-04,AeroBreathe,Respiratory,Europe,Claire Moreau,25.0,240.0,6000.0
+TXN-1364,2025-09-26,CardioPulse,Cardiology,North America,Daniel Brooks,93.0,320.0,29760.0
+TXN-1365,2025-09-17,AeroBreathe,Respiratory,Europe,Lucas Weber,79.0,240.0,18960.0
+TXN-1366,2025-01-23,  glucobalance ,Diabetes,LATIN AMERICA,Mateo Silva,110.0,185.0,20350.0
+TXN-1367,2025-01-09,CardioPulse,Cardiology,Asia-Pacific,Mei Lin,44.0,320.0,10560.0
+TXN-1368,2025-12-03,OncoVex,Oncology,Asia-Pacific,Arjun Mehta,35.0,1250.0,43750.0
+TXN-1369,2025-06-20,ImmunoShield,Immunology,North America,Daniel Brooks,31.0,890.0,27590.0
+TXN-1370,2025-11-26,ImmunoShield,Immunology,Asia-Pacific,Arjun Mehta,42.0,890.0,37380.0
+TXN-1371,2025-12-23,GlucoBalance,Diabetes,Europe,Elena Rostova,46.0,185.0,8510.0
+TXN-1372,2025-08-23,OncoVex,Oncology,North America,Alex Morgan,28.0,1250.0,35000.0
+TXN-1373,2025-04-13,OncoVex,Oncology,North America,Priya Nair,20.0,1250.0,25000.0
+TXN-1374,2025-07-23,AeroBreathe,Respiratory,Europe,Elena Rostova,38.0,240.0,9120.0
+TXN-1375,2025-05-27,CardioPulse,Cardiology,Latin America,Sofia Alvarez,62.0,320.0,19840.0
+TXN-1376,2025-05-20,OncoVex,Oncology,Asia-Pacific,Mei Lin,33.0,1250.0,41250.0
+TXN-1377,2025-07-24,GlucoBalance,Diabetes,Latin America,Mateo Silva,71.0,185.0,13135.0
+TXN-1378,2025-04-06,GlucoBalance,Diabetes,Asia-Pacific,Mei Lin,91.0,185.0,16835.0
+TXN-1379,2025-05-17,OncoVex,Oncology,Asia-Pacific,Kenji Tanaka,18.0,1250.0,22500.0
+TXN-1380,2025-11-05,ImmunoShield,Immunology,Europe,Lucas Weber,16.0,890.0,14240.0
+TXN-1381,2025-02-10,CardioPulse,Cardiology,Asia-Pacific,Mei Lin,69.0,320.0,22080.0
+TXN-1382,2025-11-05,GlucoBalance,Diabetes,North America,Priya Nair,84.0,185.0,15540.0
+TXN-1383,2025-08-17,OncoVex,Oncology,Asia-Pacific,Mei Lin,23.0,1250.0,28750.0
+TXN-1384,2025-08-11,CardioPulse,Cardiology,Europe,Elena Rostova,27.0,320.0,8640.0
+TXN-1385,2025-12-10,GlucoBalance,Diabetes,Europe,Claire Moreau,139.0,185.0,25715.0
+TXN-1386,2025-03-23,OncoVex,Oncology,North America,Daniel Brooks,25.0,1250.0,31250.0
+TXN-1387,2025-08-13,OncoVex,Oncology,North America,Alex Morgan,27.0,1250.0,33750.0
+TXN-1388,2025-11-27,CardioPulse,Cardiology,Europe,Claire Moreau,,320.0,8640.0
+TXN-1389,2025-11-06,ImmunoShield,Immunology,Asia-Pacific,Mei Lin,35.0,890.0,31150.0
+TXN-1390,2025-08-16,OncoVex,Oncology,Europe,Claire Moreau,15.0,1250.0,18750.0
+TXN-1391,2025-07-23,CardioPulse,Cardiology,Asia-Pacific,Kenji Tanaka,33.0,320.0,10560.0
+TXN-1392,2025-01-14,ImmunoShield,Immunology,Europe,Lucas Weber,38.0,890.0,33820.0
+TXN-1393,2025-03-02,CardioPulse,Cardiology,Asia-Pacific,Arjun Mehta,75.0,320.0,24000.0
+TXN-1394,2025-04-20,AeroBreathe,Respiratory,North America,Priya Nair,38.0,240.0,9120.0
+TXN-1395,2025-03-04,ImmunoShield,Immunology,Asia-Pacific,Mei Lin,19.0,890.0,16910.0
+TXN-1396,2025-08-16,OncoVex,Oncology,Asia-Pacific,Mei Lin,24.0,1250.0,30000.0
+TXN-1397,2025-06-27,OncoVex,Oncology,Europe,Lucas Weber,35.0,1250.0,43750.0
+TXN-1398,2025-06-03,ImmunoShield,Immunology,Asia-Pacific,Arjun Mehta,20.0,890.0,17800.0
+TXN-1399,2025-07-05,AeroBreathe,Respiratory,North America,Alex Morgan,31.0,240.0,7440.0
+TXN-1400,2025-05-02,GlucoBalance,Diabetes,North America,Daniel Brooks,103.0,185.0,19055.0
+TXN-1401,2025-07-08,GlucoBalance,Diabetes,Asia-Pacific,,45.0,185.0,8325.0
+TXN-1402,2025-11-10,OncoVex,Oncology,North America,Priya Nair,31.0,1250.0,38750.0
+TXN-1403,2025-09-03,AeroBreathe,Respiratory,Europe,Lucas Weber,25.0,240.0,6000.0
+TXN-1404,2025-03-06,CardioPulse,Cardiology,Asia-Pacific,Mei Lin,77.0,320.0,24640.0
+TXN-1405,2025-12-15,AeroBreathe,Respiratory,North America,Daniel Brooks,46.0,240.0,11040.0
+TXN-1406,2025-03-08,GlucoBalance,Diabetes,Europe,Elena Rostova,44.0,185.0,8140.0
+TXN-1407,2025-09-23,ImmunoShield,Immunology,North America,Alex Morgan,29.0,890.0,25810.0
+TXN-1408,2025-12-30,ImmunoShield,Immunology,North America,Daniel Brooks,31.0,890.0,27590.0
+TXN-1409,2025-02-10,CardioPulse,Cardiology,North America,Daniel Brooks,50.0,320.0,16000.0
+TXN-1410,2025-03-06,CardioPulse,Cardiology,Europe,Elena Rostova,82.0,320.0,26240.0
+TXN-1411,2025-11-25,ImmunoShield,Immunology,Europe,Claire Moreau,19.0,890.0,16910.0
+TXN-1412,2025-03-29,AeroBreathe,Respiratory,Asia-Pacific,Arjun Mehta,57.0,240.0,13680.0
+TXN-1413,2025-10-16,OncoVex,Oncology,Asia-Pacific,Kenji Tanaka,8.0,1250.0,10000.0
+TXN-1414,2025-01-24,AeroBreathe,Respiratory,North America,Alex Morgan,60.0,240.0,14400.0
+TXN-1415,2025-11-13,OncoVex,Oncology,Europe,Claire Moreau,25.0,1250.0,31250.0
+TXN-1416,2025-05-29,CardioPulse,Cardiology,Europe,Claire Moreau,71.0,320.0,22720.0
+TXN-1417,2025-06-02,GlucoBalance,Diabetes,North America,Alex Morgan,53.0,185.0,9805.0
+TXN-1418,2025-08-14,GlucoBalance,Diabetes,Europe,Elena Rostova,69.0,185.0,12765.0
+TXN-1419,2025-11-07,ImmunoShield,Immunology,North America,Daniel Brooks,32.0,890.0,28480.0
+TXN-1420,2025-06-26,GlucoBalance,Diabetes,North America,Priya Nair,101.0,185.0,18685.0
+TXN-1421,2025-10-15,OncoVex,Oncology,North America,Priya Nair,9.0,1250.0,11250.0
+TXN-1422,2025-05-17,GlucoBalance,Diabetes,North America,Alex Morgan,36.0,185.0,6660.0
+TXN-1423,2025-05-29,GlucoBalance,Diabetes,Latin America,Mateo Silva,61.0,185.0,11285.0
+TXN-1424,2025-03-23,CardioPulse,Cardiology,Latin America,Camila Torres,59.0,320.0,18880.0
+TXN-1425,2025-04-08,ImmunoShield,Immunology,Europe,Claire Moreau,35.0,890.0,31150.0
+TXN-1426,2025-09-13,CardioPulse,Cardiology,Europe,Elena Rostova,74.0,320.0,23680.0
+TXN-1427,2025-09-16,GlucoBalance,Diabetes,Latin America,Sofia Alvarez,109.0,185.0,20165.0
+TXN-1428,2025-06-30,OncoVex,Oncology,North America,Priya Nair,25.0,1250.0,31250.0
+TXN-1429,2025-12-01,GlucoBalance,Diabetes,North America,Alex Morgan,52.0,185.0,9620.0
+TXN-1430,2025-08-09,ImmunoShield,Immunology,Latin America,Camila Torres,29.0,890.0,25810.0
+TXN-1431,2025-07-26,CardioPulse,Cardiology,North America,Alex Morgan,89.0,320.0,28480.0
+TXN-1432,2025-10-15,ImmunoShield,Immunology,Europe,Lucas Weber,13.0,890.0,11570.0
+TXN-1433,2025-07-17,AeroBreathe,Respiratory,Europe,Claire Moreau,48.0,240.0,11520.0
+TXN-1434,2025-11-16,AeroBreathe,Respiratory,North America,Alex Morgan,74.0,240.0,17760.0
+TXN-1435,2025-07-11,CardioPulse,Cardiology,Europe,Lucas Weber,37.0,320.0,11840.0
+TXN-1436,2025-04-12,AeroBreathe,Respiratory,Europe,Claire Moreau,19.0,240.0,4560.0
+TXN-1437,2025-01-24,OncoVex,Oncology,North America,Priya Nair,26.0,1250.0,32500.0
+TXN-1438,2025-08-31,AeroBreathe,Respiratory,Europe,Claire Moreau,75.0,240.0,18000.0
+TXN-1439,2025-03-13,CardioPulse,Cardiology,Latin America,Mateo Silva,39.0,320.0,12480.0
+TXN-1440,2025-07-21,AeroBreathe,Respiratory,Asia-Pacific,Mei Lin,56.0,240.0,13440.0
+TXN-1441,2025-09-17,AeroBreathe,Respiratory,Europe,Claire Moreau,56.0,240.0,13440.0
+TXN-1442,2025-09-01,OncoVex,Oncology,Europe,Claire Moreau,8.0,1250.0,10000.0
+TXN-1443,2025-08-02,AeroBreathe,Respiratory,North America,Daniel Brooks,17.0,240.0,4080.0
+TXN-1444,2025-11-02,GlucoBalance,Diabetes,North America,Daniel Brooks,148.0,185.0,27380.0
+TXN-1445,2025-10-24,AeroBreathe,Respiratory,North America,Alex Morgan,84.0,240.0,20160.0
+TXN-1446,2025-03-29,AeroBreathe,Respiratory,Europe,Claire Moreau,62.0,240.0,14880.0
+TXN-1447,2025-03-17,ImmunoShield,Immunology,North America,Daniel Brooks,15.0,890.0,13350.0
+TXN-1448,2025-04-08,OncoVex,Oncology, europe ,Lucas Weber,9.0,1250.0,11250.0
+TXN-1449,2025-07-31,ImmunoShield,Immunology,Europe,Claire Moreau,37.0,890.0,32930.0
+TXN-1450,2025-02-01,ImmunoShield,Immunology,Europe,Claire Moreau,25.0,890.0,22250.0
+TXN-1451,2025-12-06,GlucoBalance,Diabetes,Europe,Lucas Weber,62.0,185.0,11470.0
+TXN-1452,2025-08-24,AeroBreathe,Respiratory,North America,Priya Nair,45.0,240.0,10800.0
+TXN-1453,2025-11-09,GlucoBalance,Diabetes,North America,Alex Morgan,74.0,185.0,13690.0
+TXN-1454,2025-10-13,CardioPulse,Cardiology,North America,Priya Nair,62.0,320.0,19840.0
+TXN-1455,2025-12-27,ImmunoShield,Immunology,Asia-Pacific,Mei Lin,34.0,890.0,30260.0
+TXN-1456,2025-09-03,CardioPulse,Cardiology,Europe,Claire Moreau,58.0,320.0,18560.0
+TXN-1457,2025-05-28,OncoVex,Oncology,Europe,Claire Moreau,17.0,1250.0,21250.0
+TXN-1458,2025-07-22,CardioPulse,Cardiology,Latin America,Sofia Alvarez,55.0,320.0,17600.0
+TXN-1459,2025-01-22,CardioPulse,Cardiology,Latin America,Sofia Alvarez,56.0,320.0,17920.0
+TXN-1460,2025-08-15,CardioPulse,Cardiology,Asia-Pacific,Kenji Tanaka,42.0,320.0,13440.0
+TXN-1461,2025-10-03,CardioPulse,Cardiology,Latin America,Camila Torres,59.0,320.0,18880.0
+TXN-1462,2025-03-12,OncoVex,Oncology,Europe,Claire Moreau,12.0,1250.0,15000.0
+TXN-1463,2025-05-05,OncoVex,Oncology,Asia-Pacific,Arjun Mehta,12.0,1250.0,15000.0
+TXN-1464,2025-11-23,ImmunoShield,Immunology,North America,Priya Nair,33.0,890.0,29370.0
+TXN-1465,2025-08-30,OncoVex,Oncology,Asia-Pacific,Kenji Tanaka,5.0,1250.0,6250.0
+TXN-1466,2025-10-09,ImmunoShield,Immunology,Europe,Lucas Weber,42.0,890.0,37380.0
+TXN-1467,2025-11-30,ImmunoShield,Immunology,Asia-Pacific,Mei Lin,32.0,890.0,28480.0
+TXN-1468,2025-05-27,OncoVex,Oncology,Latin America,Sofia Alvarez,25.0,1250.0,31250.0
+TXN-1469,2025-10-21,ImmunoShield,Immunology,Europe,Claire Moreau,11.0,890.0,9790.0
+TXN-1470,2025-03-31,GlucoBalance,Diabetes,Latin America,Sofia Alvarez,33.0,185.0,6105.0
+TXN-1471,2025-07-23,GlucoBalance,Diabetes,North America,Daniel Brooks,65.0,185.0,12025.0
+TXN-1472,2025-01-20,OncoVex,Oncology,North America,Daniel Brooks,7.0,1250.0,8750.0
+TXN-1473,2025-06-21,CardioPulse,Cardiology,Europe,Claire Moreau,94.0,320.0,30080.0
+TXN-1474,2025-09-26,GlucoBalance,Diabetes,Latin America,Sofia Alvarez,99.0,185.0,18315.0
+TXN-1475,2025-08-28,CardioPulse,Cardiology,North America,Alex Morgan,58.0,320.0,18560.0
+TXN-1476,2025-03-25,GlucoBalance,Diabetes,Asia-Pacific,Arjun Mehta,52.0,185.0,9620.0
+TXN-1477,2025-01-08,CardioPulse,Cardiology,Asia-Pacific,Arjun Mehta,39.0,320.0,12480.0
+TXN-1478,2025-03-31,AeroBreathe,Respiratory,Asia-Pacific,Mei Lin,68.0,240.0,16320.0
+TXN-1479,2025-09-21,CardioPulse,Cardiology,North America,Daniel Brooks,34.0,320.0,10880.0
+TXN-1480,2025-04-05,ImmunoShield,Immunology,Europe,Elena Rostova,8.0,890.0,7120.0
+TXN-1481,2025-05-14,GlucoBalance,Diabetes,North America,Priya Nair,72.0,185.0,13320.0
+TXN-1482,2025-06-04,AeroBreathe,Respiratory,Asia-Pacific,Kenji Tanaka,51.0,240.0,12240.0
+TXN-1483,2025-12-01,CardioPulse,Cardiology,Asia-Pacific,Kenji Tanaka,42.0,320.0,13440.0
+TXN-1484,2025-08-27,CardioPulse,Cardiology,North America,Daniel Brooks,79.0,320.0,25280.0
+TXN-1485,2025-12-27,CardioPulse,Cardiology,Asia-Pacific,Arjun Mehta,68.0,320.0,21760.0
+TXN-1486,2025-07-08,AeroBreathe,Respiratory,North America,Alex Morgan,74.0,240.0,17760.0
+TXN-1487,2025-03-20,GlucoBalance,Diabetes,Asia-Pacific,Arjun Mehta,75.0,185.0,13875.0
+TXN-1488,2025-08-01,AeroBreathe,Respiratory,Latin America,Camila Torres,39.0,240.0,9360.0
+TXN-1489,2025-05-07,AeroBreathe,Respiratory,Latin America,Sofia Alvarez,82.0,240.0,19680.0
+TXN-1490,2025-08-17,AeroBreathe,Respiratory,Asia-Pacific,Kenji Tanaka,27.0,240.0,6480.0
+TXN-1491,2025-02-01,AeroBreathe,Respiratory,Latin America,Sofia Alvarez,75.0,240.0,18000.0
+TXN-1492,2025-03-18,ImmunoShield,Immunology,North America,Daniel Brooks,35.0,890.0,31150.0
+TXN-1493,2025-03-01,ImmunoShield,Immunology,Asia-Pacific,Mei Lin,13.0,890.0,11570.0
+TXN-1494,2025-09-19,GlucoBalance,Diabetes,Asia-Pacific,Mei Lin,48.0,185.0,8880.0
+TXN-1495,2025-09-20,GlucoBalance,Diabetes,Europe,Elena Rostova,106.0,185.0,19610.0
+TXN-1496,2025-08-25,CardioPulse,Cardiology,Asia-Pacific,Mei Lin,49.0,320.0,15680.0
+TXN-1497,2025-01-02,ImmunoShield,Immunology,Europe,Elena Rostova,31.0,890.0,27590.0
+TXN-1498,2025-06-26,OncoVex,Oncology,Europe,Elena Rostova,36.0,1250.0,45000.0
+TXN-1499,2025-02-05,GlucoBalance,diabetes  ,North America,  priya nair,48.0,185.0,8880.0
+TXN-1500,2025-03-11,GlucoBalance,Diabetes,Europe,Lucas Weber,85.0,185.0,15725.0
+TXN-1501,2025-07-13,GlucoBalance,Diabetes,North America,Daniel Brooks,96.0,185.0,17760.0
+TXN-1502,2025-03-10,CardioPulse,Cardiology,North America,Daniel Brooks,69.0,320.0,22080.0
+TXN-1503,2025-09-28,ImmunoShield,Immunology,Asia-Pacific,Kenji Tanaka,8.0,890.0,7120.0
+TXN-1504,2025-01-12,CardioPulse,Cardiology,Europe,Claire Moreau,78.0,320.0,24960.0
+TXN-1505,2025-08-06,AeroBreathe,Respiratory,Europe,Elena Rostova,43.0,240.0,10320.0
+TXN-1506,2025-08-24,CardioPulse,Cardiology,North America,Alex Morgan,32.0,320.0,10240.0
+TXN-1507,2025-01-17,GlucoBalance,Diabetes,Europe,Elena Rostova,53.0,185.0,9805.0
+TXN-1508,2025-04-16,OncoVex,Oncology,North America,Alex Morgan,18.0,1250.0,22500.0
+TXN-1509,2025-11-03,OncoVex,Oncology,North America,Alex Morgan,19.0,1250.0,23750.0
+TXN-1510,2025-08-13,ImmunoShield,Immunology,Europe,Elena Rostova,15.0,890.0,13350.0
+TXN-1511,2025-09-15,CardioPulse,Cardiology,North America,Daniel Brooks,98.0,320.0,31360.0
+TXN-1512,2025-06-13,AeroBreathe,Respiratory,Europe,Claire Moreau,59.0,240.0,14160.0
+TXN-1513,2025-05-02,CardioPulse,Cardiology,Latin America,Camila Torres,86.0,320.0,27520.0
+TXN-1514,2025-04-24,GlucoBalance,Diabetes,North America,Alex Morgan,0.0,185.0,17760.0
+TXN-1515,2025-10-30,ImmunoShield,Immunology,Europe,Lucas Weber,47.0,890.0,41830.0
+TXN-1516,2025-09-11,OncoVex,Oncology,Latin America,Camila Torres,27.0,1250.0,33750.0
+TXN-1517,2025-07-15,AeroBreathe,Respiratory,North America,Priya Nair,65.0,240.0,15600.0
+TXN-1518,2025-03-18,CardioPulse,Cardiology,Europe,Claire Moreau,78.0,320.0,24960.0
+TXN-1519,2025-05-04,ImmunoShield,Immunology,North America,Daniel Brooks,17.0,890.0,15130.0
+TXN-1520,2025-08-26,OncoVex,Oncology,Europe,Lucas Weber,21.0,1250.0,26250.0
+TXN-1521,2025-09-29,ImmunoShield,Immunology,Europe,Lucas Weber,22.0,890.0,19580.0
+TXN-1522,2025-06-19,OncoVex,Oncology,Latin America,Mateo Silva,7.0,1250.0,8750.0
+TXN-1523,2025-10-02,ImmunoShield,Immunology,North America,Priya Nair,11.0,890.0,9790.0
+TXN-1524,2025-02-07,ImmunoShield,Immunology,Asia-Pacific,Arjun Mehta,39.0,890.0,34710.0
+TXN-1525,2025-04-22,GlucoBalance,Diabetes,North America,Priya Nair,65.0,185.0,12025.0
+TXN-1526,2025-01-08,ImmunoShield,Immunology,Latin America,Camila Torres,13.0,890.0,11570.0
+TXN-1527,2025-09-03,ImmunoShield,Immunology,Asia-Pacific,Arjun Mehta,22.0,890.0,19580.0
+TXN-1528,2025-07-23,ImmunoShield,Immunology,Europe,Lucas Weber,31.0,890.0,27590.0
+TXN-1529,2025-08-27,AeroBreathe,Respiratory,Asia-Pacific,Mei Lin,45.0,240.0,10800.0
+TXN-1530,2025-07-04,AeroBreathe,Respiratory,Latin America,Mateo Silva,26.0,240.0,6240.0
+TXN-1531,2025-08-29,CardioPulse,Cardiology,Latin America,Mateo Silva,56.0,320.0,17920.0
+TXN-1532,2025-07-31,OncoVex,Oncology,Europe,Elena Rostova,27.0,1250.0,33750.0
+TXN-1533,2025-03-16,OncoVex,Oncology,North America,Daniel Brooks,23.0,1250.0,28750.0
+TXN-1534,2025-08-02,CardioPulse,Cardiology,North America,Priya Nair,46.0,320.0,14720.0
+TXN-1535,2025-07-14,AeroBreathe,Respiratory,Asia-Pacific,Mei Lin,82.0,240.0,19680.0
+TXN-1536,2025-12-02,CardioPulse,Cardiology,North America,Priya Nair,98.0,320.0,31360.0
+TXN-1537,2025-08-24,ImmunoShield,Immunology,Asia-Pacific,Mei Lin,17.0,890.0,15130.0
+TXN-1538,2025-03-13,AeroBreathe,Respiratory,Europe,Claire Moreau,22.0,240.0,5280.0
+TXN-1539,2025-09-26,OncoVex,Oncology,Asia-Pacific,Kenji Tanaka,37.0,1250.0,46250.0
+TXN-1540,2025-12-09,OncoVex,Oncology,Asia-Pacific,Mei Lin,11.0,1250.0,13750.0
+TXN-1541,2025-11-19,ImmunoShield,Immunology,North America,Alex Morgan,9.0,890.0,8010.0
+TXN-1542,2025-04-22,AeroBreathe,Respiratory,Europe,Elena Rostova,72.0,240.0,17280.0
+TXN-1543,2025-12-04,GlucoBalance,Diabetes,North America,Daniel Brooks,120.0,185.0,22200.0
+TXN-1544,2025-07-30,OncoVex,Oncology,North America,Daniel Brooks,13.0,1250.0,16250.0
+TXN-1545,2025-10-02,CardioPulse,Cardiology,North America,Daniel Brooks,82.0,320.0,26240.0
+TXN-1546,2025-04-02,OncoVex,Oncology,Latin America,Camila Torres,9.0,1250.0,11250.0
+TXN-1547,2025-05-04,ImmunoShield,Immunology,Europe,Lucas Weber,30.0,890.0,26700.0
+TXN-1548,2025-05-17,GlucoBalance,Diabetes,North America,Priya Nair,88.0,185.0,16280.0
+TXN-1549,2025-10-17,ImmunoShield,Immunology,Latin America,Sofia Alvarez,30.0,890.0,26700.0
+TXN-1550,2025-12-17,OncoVex,Oncology,Asia-Pacific,Arjun Mehta,35.0,1250.0,43750.0
+TXN-1551,2025-01-17,OncoVex,Oncology,Europe,Lucas Weber,19.0,1250.0,23750.0
+TXN-1552,2025-09-01,OncoVex,Oncology,Europe,Claire Moreau,10.0,1250.0,12500.0
+TXN-1553,2025-02-12,GlucoBalance,Diabetes,Asia-Pacific,Arjun Mehta,117.0,185.0,21645.0
+TXN-1554,2025-06-19,AeroBreathe,Respiratory,Latin America,Sofia Alvarez,87.0,240.0,20880.0
+TXN-1555,2025-01-22,ImmunoShield,Immunology,North America,Daniel Brooks,39.0,890.0,34710.0
+TXN-1556,2025-09-01,CardioPulse,Cardiology,North America,Alex Morgan,58.0,320.0,18560.0
+TXN-1557,2025-10-06,AeroBreathe,Respiratory,Asia-Pacific,Kenji Tanaka,61.0,240.0,14640.0
+TXN-1558,2025-01-09,ImmunoShield,Immunology,Europe,Claire Moreau,29.0,890.0,25810.0
+TXN-1559,2025-02-09,CardioPulse,Cardiology,North America,Alex Morgan,83.0,320.0,26560.0
+TXN-1560,2025-07-19,AeroBreathe,Respiratory,North America,Daniel Brooks,31.0,240.0,7440.0
+TXN-1561,2025-12-19,OncoVex,Oncology,Europe,Lucas Weber,7.0,1250.0,8750.0
+TXN-1562,2025-02-20,GlucoBalance,Diabetes,North America,Alex Morgan,66.0,185.0,12210.0
+TXN-1563,2025-11-06,AeroBreathe,Respiratory,Latin America,Mateo Silva,64.0,240.0,15360.0
+TXN-1564,2025-01-16,CardioPulse,Cardiology,Asia-Pacific,Mei Lin,72.0,320.0,23040.0
+TXN-1565,2025-04-27,CardioPulse,Cardiology,Europe,Lucas Weber,71.0,320.0,22720.0
+TXN-1566,2025-04-06,AeroBreathe,Respiratory,Asia-Pacific,Kenji Tanaka,49.0,240.0,11760.0
+TXN-1567,2025-05-07,OncoVex,Oncology,North America,Alex Morgan,17.0,1250.0,21250.0
+TXN-1568,2025-12-31,ImmunoShield,Immunology,Asia-Pacific,Mei Lin,37.0,890.0,32930.0
+TXN-1569,2025-02-24,OncoVex,Oncology,North America,Priya Nair,17.0,1250.0,21250.0
+TXN-1570,2025-07-04,CardioPulse,Cardiology,North America,Alex Morgan,42.0,320.0,13440.0
+TXN-1571,2025-08-09,GlucoBalance,Diabetes,Europe,Claire Moreau,77.0,185.0,14245.0
+TXN-1572,2025-02-22,OncoVex,Oncology,North America,Daniel Brooks,6.0,1250.0,7500.0
+TXN-1573,2025-11-02,AeroBreathe,Respiratory,Asia-Pacific,Mei Lin,18.0,240.0,4320.0
+TXN-1574,2025-05-30,GlucoBalance,Diabetes,Europe,Elena Rostova,122.0,185.0,22570.0
+TXN-1575,2025-10-14,ImmunoShield,Immunology,Europe,Elena Rostova,35.0,890.0,31150.0
+TXN-1576,2025-03-28,  immunoshield ,Immunology,NORTH AMERICA,Priya Nair,38.0,890.0,33820.0
+TXN-1577,2025-03-16,OncoVex,Oncology,North America,Priya Nair,18.0,1250.0,22500.0
+TXN-1578,2025-06-03,GlucoBalance,Diabetes,Asia-Pacific,Mei Lin,66.0,185.0,12210.0
+TXN-1579,2025-05-07,GlucoBalance,Diabetes,Europe,Elena Rostova,88.0,185.0,16280.0
+TXN-1580,2025-02-24,ImmunoShield,Immunology,North America,Priya Nair,26.0,890.0,23140.0
+TXN-1581,2025-11-14,GlucoBalance,Diabetes,Asia-Pacific,Mei Lin,98.0,185.0,18130.0
+TXN-1582,2025-06-21,GlucoBalance,Diabetes,Asia-Pacific,Arjun Mehta,112.0,185.0,
+TXN-1583,2025-03-11,CardioPulse,Cardiology,North America,Daniel Brooks,44.0,320.0,14080.0
+TXN-1584,2025-09-03,CardioPulse,Cardiology,North America,Priya Nair,63.0,320.0,20160.0
+TXN-1585,2025-05-30,GlucoBalance,Diabetes,Latin America,Sofia Alvarez,-10.0,185.0,13135.0
+TXN-1586,2025-07-12,CardioPulse,Cardiology,Asia-Pacific,Mei Lin,64.0,320.0,20480.0
+TXN-1587,2025-02-28,AeroBreathe,Respiratory,North America,,34.0,240.0,8160.0
+TXN-1588,2025-12-16,AeroBreathe,Respiratory,North America,Daniel Brooks,89.0,240.0,21360.0
+TXN-1589,2025-12-29,ImmunoShield,Immunology,Europe,Lucas Weber,14.0,890.0,12460.0
+TXN-1590,2025-07-29,GlucoBalance,Diabetes,North America,Priya Nair,58.0,185.0,10730.0
+TXN-1591,2025-05-10,ImmunoShield,Immunology,Asia-Pacific,Mei Lin,12.0,890.0,10680.0
+TXN-1592,2025-08-18,AeroBreathe,Respiratory,Europe,Lucas Weber,78.0,240.0,18720.0
+TXN-1593,2025-09-17,GlucoBalance,Diabetes,Europe,Lucas Weber,125.0,185.0,23125.0
+TXN-1594,2025-10-02,AeroBreathe,Respiratory,Europe,Elena Rostova,31.0,240.0,7440.0
+TXN-1595,2025-05-08,CardioPulse,Cardiology,North America,Daniel Brooks,25.0,320.0,8000.0
+TXN-1596,2025-10-16,GlucoBalance,Diabetes,Latin America,Mateo Silva,94.0,185.0,17390.0
+TXN-1597,2025-02-24,OncoVex,Oncology,North America,Alex Morgan,19.0,1250.0,23750.0
+TXN-1598,2025-09-23,AeroBreathe,Respiratory,Europe,Claire Moreau,45.0,240.0,10800.0
+TXN-1599,2025-08-17,CardioPulse,Cardiology,Europe,Claire Moreau,89.0,320.0,28480.0
+TXN-1600,2025-12-20,AeroBreathe,Respiratory,North America,Alex Morgan,91.0,240.0,21840.0
+TXN-1601,2025-02-23,  cardiopulse ,Cardiology,EUROPE,Elena Rostova,31.0,320.0,9920.0
+TXN-1602,2025-03-14,CardioPulse,Cardiology,North America,Priya Nair,45.0,320.0,14400.0
+TXN-1603,2025-09-24,GlucoBalance,Diabetes,North America,Alex Morgan,90.0,185.0,16650.0
+TXN-1604,2025-12-23,GlucoBalance,Diabetes,North America,Priya Nair,,185.0,7770.0
+TXN-1605,2025-12-30,OncoVex,Oncology,North America,Priya Nair,30.0,1250.0,37500.0
+TXN-1606,2025-02-25,ImmunoShield,Immunology,Latin America,Camila Torres,21.0,890.0,18690.0
+TXN-1607,2025-09-22,ImmunoShield,Immunology,Europe,Lucas Weber,45.0,890.0,40050.0
+TXN-1608,2025-08-07,GlucoBalance,Diabetes,North America,Priya Nair,103.0,185.0,19055.0
+TXN-1609,2025-04-05,ImmunoShield,Immunology,Asia-Pacific,Mei Lin,31.0,890.0,27590.0
+TXN-1610,2025-01-15,AeroBreathe,Respiratory,Latin America,Mateo Silva,61.0,240.0,14640.0
+TXN-1611,2025-07-19,OncoVex,Oncology,Asia-Pacific,Kenji Tanaka,13.0,1250.0,16250.0
+TXN-1612,2025-12-27,OncoVex,Oncology,Europe,Claire Moreau,12.0,1250.0,15000.0
+TXN-1613,2025-07-07,CardioPulse,Cardiology,North America,Alex Morgan,51.0,320.0,16320.0
+TXN-1614,2025-12-10,GlucoBalance,Diabetes,Europe,Claire Moreau,84.0,185.0,15540.0
+TXN-1615,2025-11-02,GlucoBalance,Diabetes,Europe,Claire Moreau,50.0,185.0,9250.0
+TXN-1616,2025-06-28,CardioPulse,Cardiology,Asia-Pacific,Arjun Mehta,45.0,320.0,14400.0
+TXN-1617,2025-12-11,CardioPulse,Cardiology,Latin America,Camila Torres,36.0,320.0,
+TXN-1618,2025-12-11,ImmunoShield,Immunology,North America,Alex Morgan,32.0,890.0,28480.0
+TXN-1619,2025-03-01,ImmunoShield,Immunology,Europe,Elena Rostova,39.0,890.0,34710.0
+TXN-1620,2025-07-18,GlucoBalance,Diabetes,Europe,Claire Moreau,77.0,185.0,14245.0
+TXN-1621,2025-08-05,ImmunoShield,Immunology,Europe,Claire Moreau,18.0,890.0,16020.0
+TXN-1622,2025-10-12,ImmunoShield,Immunology,Europe,Elena Rostova,21.0,890.0,18690.0
+TXN-1623,2025-06-11,GlucoBalance,Diabetes,Europe,Lucas Weber,33.0,185.0,6105.0
+TXN-1624,2025-09-06,ImmunoShield,Immunology,North America,Priya Nair,45.0,890.0,40050.0
+TXN-1625,2025-09-16,GlucoBalance,Diabetes,Europe,Lucas Weber,87.0,185.0,16095.0
+TXN-1626,2025-12-30,GlucoBalance,Diabetes,Europe,Elena Rostova,122.0,185.0,22570.0
+TXN-1627,2025-01-16,ImmunoShield,Immunology,North America,Priya Nair,19.0,890.0,
+TXN-1628,2025-10-03,CardioPulse,Cardiology,North America,Priya Nair,101.0,320.0,32320.0
+TXN-1629,2025-09-11,AeroBreathe,Respiratory, europe ,Claire Moreau,30.0,240.0,7200.0
+TXN-1630,2025-05-18,AeroBreathe,Respiratory,Asia-Pacific,Mei Lin,84.0,240.0,20160.0
+TXN-1631,2025-01-22,GlucoBalance,Diabetes,Europe,Lucas Weber,38.0,185.0,7030.0
+TXN-1632,2025-12-01,ImmunoShield,Immunology,North America,Alex Morgan,43.0,890.0,38270.0
+TXN-1633,2025-05-15,CardioPulse,Cardiology,Latin America,Sofia Alvarez,76.0,320.0,24320.0
+TXN-1634,2025-03-02,ImmunoShield,Immunology,North America,Daniel Brooks,44.0,890.0,39160.0
+TXN-1635,2025-12-19,CardioPulse,Cardiology,Latin America,Camila Torres,89.0,320.0,28480.0
+TXN-1636,2025-03-26,AeroBreathe,Respiratory,North America,Alex Morgan,40.0,240.0,9600.0
+TXN-1637,2025-01-31,AeroBreathe,Respiratory,North America,Priya Nair,73.0,240.0,17520.0
+TXN-1638,2025-03-28,CardioPulse,Cardiology,Latin America,Mateo Silva,56.0,320.0,17920.0
+TXN-1639,2025-10-21,CardioPulse,Cardiology,Latin America,Camila Torres,35.0,320.0,11200.0
+TXN-1640,2025-03-11,GlucoBalance,Diabetes,Latin America,Mateo Silva,111.0,185.0,20535.0
+TXN-1641,2025-03-06,ImmunoShield,Immunology,North America,Daniel Brooks,27.0,890.0,24030.0
+TXN-1642,2025-05-07,GlucoBalance,Diabetes,Europe,Claire Moreau,110.0,185.0,20350.0
+TXN-1643,2025-05-18,GlucoBalance,Diabetes,Europe,Elena Rostova,111.0,185.0,20535.0
+TXN-1644,2025-02-17,GlucoBalance,Diabetes,Europe,Lucas Weber,106.0,185.0,19610.0
+TXN-1645,2025-07-08,GlucoBalance,Diabetes,Latin America,Mateo Silva,101.0,185.0,18685.0
+TXN-1646,2025-01-02,OncoVex,Oncology,Asia-Pacific,Mei Lin,22.0,1250.0,27500.0
+TXN-1647,2025-12-07,CardioPulse,Cardiology,Asia-Pacific,Arjun Mehta,84.0,320.0,26880.0
+TXN-1648,2025-04-22,GlucoBalance,Diabetes,Asia-Pacific,Mei Lin,61.0,185.0,11285.0
+TXN-1649,2025-06-15,CardioPulse,Cardiology,North America,Daniel Brooks,38.0,320.0,12160.0
+TXN-1650,2025-10-17,GlucoBalance,Diabetes,Asia-Pacific,Arjun Mehta,140.0,185.0,25900.0
+TXN-1651,2025-01-25,OncoVex,Oncology,North America,Priya Nair,4.0,1250.0,5000.0
+TXN-1652,2025-03-05,ImmunoShield,Immunology,Europe,Elena Rostova,34.0,890.0,30260.0
+TXN-1653,2025-04-14,ImmunoShield,Immunology,Latin America,Mateo Silva,17.0,890.0,15130.0
+TXN-1654,2025-05-21,OncoVex,Oncology,Asia-Pacific,Mei Lin,7.0,1250.0,8750.0
+TXN-1655,2025-07-10,  immunoshield ,Immunology,NORTH AMERICA,Daniel Brooks,26.0,890.0,23140.0
+TXN-1656,2025-12-25,ImmunoShield,Immunology,Europe,Elena Rostova,17.0,890.0,15130.0
+TXN-1657,2025-01-01,ImmunoShield,Immunology,Europe,Elena Rostova,40.0,890.0,35600.0
+TXN-1658,2025-04-26,AeroBreathe,Respiratory,Asia-Pacific,Kenji Tanaka,15.0,240.0,3600.0
+TXN-1659,2025-12-23,CardioPulse,Cardiology,Asia-Pacific,Mei Lin,43.0,320.0,13760.0
+TXN-1660,2025-09-02,OncoVex,Oncology,North America,Alex Morgan,29.0,1250.0,36250.0
+TXN-1661,2025-02-22,OncoVex,Oncology,North America,Priya Nair,-10.0,1250.0,10000.0
+TXN-1662,2025-07-15,ImmunoShield,Immunology,Asia-Pacific,Arjun Mehta,16.0,890.0,14240.0
+TXN-1663,2025-02-05,AeroBreathe,Respiratory,Europe,Claire Moreau,32.0,240.0,7680.0
+TXN-1664,2025-08-14,CardioPulse,Cardiology,Asia-Pacific,Arjun Mehta,37.0,320.0,11840.0
+TXN-1665,2025-07-30,AeroBreathe,Respiratory, asia-pacific ,Kenji Tanaka,25.0,240.0,6000.0
+TXN-1666,2025-02-21,ImmunoShield,Immunology,Asia-Pacific,Arjun Mehta,29.0,890.0,25810.0
+TXN-1667,2025-06-29,GlucoBalance,Diabetes,North America,Alex Morgan,65.0,185.0,12025.0
+TXN-1668,2025-05-22,OncoVex,Oncology,North America,Daniel Brooks,24.0,1250.0,30000.0
+TXN-1669,2025-11-08,CardioPulse,Cardiology,Asia-Pacific,Arjun Mehta,26.0,320.0,8320.0
+TXN-1670,2025-12-04,CardioPulse,Cardiology,North America,Daniel Brooks,102.0,320.0,32640.0
+TXN-1671,2025-04-07,GlucoBalance,Diabetes,North America,Alex Morgan,124.0,185.0,22940.0
+TXN-1672,2025-05-03,GlucoBalance,Diabetes,Europe,Elena Rostova,93.0,185.0,17205.0
+TXN-1673,2025-11-23,AeroBreathe,Respiratory,North America,Alex Morgan,70.0,240.0,16800.0
+TXN-1674,2025-06-12,ImmunoShield,Immunology,Europe,Claire Moreau,36.0,890.0,32040.0
+TXN-1675,2025-07-07,AeroBreathe,Respiratory,Asia-Pacific,Mei Lin,23.0,240.0,5520.0
+TXN-1676,2025-01-09,AeroBreathe,Respiratory,North America,Priya Nair,37.0,240.0,8880.0
+TXN-1677,2025-01-21,OncoVex,Oncology,Latin America,Mateo Silva,18.0,1250.0,22500.0
+TXN-1678,2025-05-27,AeroBreathe,Respiratory,Asia-Pacific,Mei Lin,66.0,240.0,15840.0
+TXN-1679,2025-02-12,AeroBreathe,Respiratory,Europe,Elena Rostova,45.0,240.0,10800.0
+TXN-1680,2025-02-12,CardioPulse,Cardiology,North America,Alex Morgan,35.0,320.0,11200.0
+TXN-1681,2025-10-02,CardioPulse,Cardiology,Europe,Claire Moreau,31.0,320.0,9920.0
+TXN-1682,2025-06-08,GlucoBalance,Diabetes,Asia-Pacific,Kenji Tanaka,,185.0,7215.0
+TXN-1683,2025-05-06,OncoVex,Oncology,Latin America,Sofia Alvarez,19.0,1250.0,23750.0
+TXN-1684,2025-11-10,AeroBreathe,Respiratory,North America,Daniel Brooks,42.0,240.0,10080.0
+TXN-1685,2025-03-03,OncoVex,Oncology,Asia-Pacific,Arjun Mehta,5.0,1250.0,6250.0
+TXN-1686,2025-03-25,GlucoBalance,Diabetes,Latin America,Camila Torres,94.0,185.0,17390.0
+TXN-1687,2025-05-13,ImmunoShield,Immunology,Europe,Claire Moreau,25.0,890.0,22250.0
+TXN-1688,2025-03-02,OncoVex,Oncology,North America,Priya Nair,13.0,1250.0,16250.0
+TXN-1689,2025-09-26,OncoVex,Oncology,North America,Daniel Brooks,26.0,1250.0,32500.0
+TXN-1690,2025-02-09,GlucoBalance,Diabetes,Europe,Lucas Weber,33.0,185.0,6105.0
+TXN-1691,2025-09-13,AeroBreathe,Respiratory,North America,Alex Morgan,49.0,240.0,11760.0
+TXN-1692,2025-02-22,AeroBreathe,Respiratory,Asia-Pacific,Kenji Tanaka,40.0,240.0,9600.0
+TXN-1693,2025-09-18,OncoVex,Oncology,North America,Alex Morgan,13.0,1250.0,16250.0
+TXN-1694,2025-01-24,GlucoBalance,Diabetes,Europe,Elena Rostova,46.0,185.0,8510.0
+TXN-1695,2025-01-19,AeroBreathe,Respiratory,Asia-Pacific,Arjun Mehta,60.0,240.0,14400.0
+TXN-1696,2025-04-25,CardioPulse,Cardiology,North America,Daniel Brooks,57.0,320.0,18240.0
+TXN-1697,2025-05-19,OncoVex,Oncology,Europe,Elena Rostova,21.0,1250.0,26250.0
+TXN-1698,2025-12-11,OncoVex,Oncology,North America,Daniel Brooks,7.0,1250.0,8750.0
+TXN-1699,2025-07-25,OncoVex,Oncology,Latin America,Mateo Silva,28.0,1250.0,35000.0
+TXN-1700,2025-06-09,CardioPulse,Cardiology,North America,Priya Nair,22.0,320.0,7040.0
+TXN-1701,2025-07-08,ImmunoShield,Immunology,North America,Priya Nair,22.0,890.0,19580.0
+TXN-1702,2025-08-26,CardioPulse,Cardiology,Europe,Lucas Weber,42.0,320.0,13440.0
+TXN-1703,2025-10-07,ImmunoShield,Immunology,North America,Priya Nair,10.0,890.0,8900.0
+TXN-1704,2025-04-30,AeroBreathe,Respiratory,North America,Daniel Brooks,15.0,240.0,3600.0
+TXN-1705,2025-06-21,OncoVex,Oncology,Asia-Pacific,Mei Lin,34.0,1250.0,42500.0
+TXN-1706,2025-06-07,OncoVex,Oncology,North America,Alex Morgan,,1250.0,23750.0
+TXN-1707,2025-09-09,OncoVex,Oncology,Latin America,Sofia Alvarez,28.0,1250.0,35000.0
+TXN-1708,2025-05-24,OncoVex,Oncology,North America,Alex Morgan,33.0,1250.0,41250.0
+TXN-1709,2025-09-24,GlucoBalance,Diabetes,Asia-Pacific,Mei Lin,92.0,185.0,17020.0
+TXN-1710,2025-02-13,AeroBreathe,Respiratory,North America,Alex Morgan,58.0,240.0,13920.0
+TXN-1711,2025-02-08,AeroBreathe,respiratory  ,Europe,  lucas weber,28.0,240.0,6720.0
+TXN-1712,2025-05-02,CardioPulse,Cardiology,North America,Priya Nair,70.0,320.0,22400.0
+TXN-1713,2025-12-25,CardioPulse,Cardiology,North America,Priya Nair,59.0,320.0,18880.0
+TXN-1714,2025-02-08,ImmunoShield,Immunology,North America,Daniel Brooks,13.0,890.0,11570.0
+TXN-1715,2025-03-21,OncoVex,Oncology,North America,Priya Nair,15.0,1250.0,18750.0
+TXN-1716,2025-07-28,OncoVex,Oncology,Europe,Elena Rostova,18.0,1250.0,22500.0
+TXN-1717,2025-06-07,GlucoBalance,Diabetes,North America,Alex Morgan,43.0,185.0,7955.0
+TXN-1718,2025-03-22,CardioPulse,Cardiology,Asia-Pacific,Arjun Mehta,24.0,320.0,7680.0
+TXN-1719,2025-04-21,CardioPulse,Cardiology,North America,,48.0,320.0,15360.0
+TXN-1720,2025-07-02,GlucoBalance,Diabetes,Europe,Claire Moreau,66.0,185.0,12210.0
+TXN-1721,2025-05-14,ImmunoShield,Immunology,North America,Priya Nair,36.0,890.0,32040.0
+TXN-1722,2025-10-12,AeroBreathe,Respiratory,North America,Priya Nair,31.0,240.0,7440.0
+TXN-1723,2025-03-13,OncoVex,Oncology,North America,Alex Morgan,9.0,1250.0,11250.0
+TXN-1724,2025-04-12,GlucoBalance,Diabetes,Europe,Claire Moreau,106.0,185.0,19610.0
+TXN-1725,2025-02-13,AeroBreathe,Respiratory, europe ,Elena Rostova,15.0,240.0,3600.0
+TXN-1726,2025-02-03,ImmunoShield,Immunology,Latin America,Mateo Silva,14.0,890.0,12460.0
+TXN-1727,2025-02-17,CardioPulse,Cardiology,North America,Priya Nair,23.0,320.0,7360.0
+TXN-1728,2025-03-28,AeroBreathe,Respiratory,Europe,Claire Moreau,64.0,240.0,15360.0
+TXN-1729,2025-09-12,OncoVex,Oncology,Europe,Lucas Weber,10.0,1250.0,12500.0
+TXN-1730,2025-07-01,ImmunoShield,Immunology,Latin America,Mateo Silva,24.0,890.0,21360.0
+TXN-1731,2025-08-17,ImmunoShield,Immunology,North America,Daniel Brooks,22.0,890.0,19580.0
+TXN-1732,2025-11-28,CardioPulse,Cardiology,Europe,Claire Moreau,92.0,320.0,29440.0
+TXN-1733,2025-02-01,OncoVex,Oncology,North America,Alex Morgan,16.0,1250.0,20000.0
+TXN-1734,2025-04-13,AeroBreathe,Respiratory,North America,Daniel Brooks,16.0,240.0,3840.0
+TXN-1735,2025-07-15,CardioPulse,Cardiology,Europe,Lucas Weber,62.0,320.0,19840.0
+TXN-1736,2025-10-17,AeroBreathe,Respiratory,North America,Priya Nair,42.0,240.0,10080.0
+TXN-1737,2025-01-14,CardioPulse,Cardiology,Europe,Elena Rostova,48.0,320.0,15360.0
+TXN-1738,2025-01-30,GlucoBalance,Diabetes,Europe,Claire Moreau,52.0,185.0,9620.0
+TXN-1739,2025-03-23,OncoVex,Oncology,North America,Alex Morgan,13.0,1250.0,16250.0
+TXN-1740,2025-10-01,OncoVex,Oncology,Asia-Pacific,Kenji Tanaka,25.0,1250.0,31250.0
+TXN-1741,2025-07-18,CardioPulse,Cardiology,Latin America,Sofia Alvarez,41.0,320.0,13120.0
+TXN-1742,2025-05-02,AeroBreathe,Respiratory,North America,Daniel Brooks,60.0,240.0,14400.0
+TXN-1743,2025-10-30,OncoVex,Oncology,Asia-Pacific,Mei Lin,38.0,1250.0,47500.0
+TXN-1744,2025-10-18,AeroBreathe,Respiratory,North America,Alex Morgan,86.0,240.0,20640.0
+TXN-1745,2025-10-05,CardioPulse,Cardiology,North America,Alex Morgan,34.0,320.0,10880.0
+TXN-1746,2025-01-29,ImmunoShield,Immunology,Europe,Elena Rostova,36.0,890.0,32040.0
+TXN-1747,2025-09-02,OncoVex,Oncology,North America,,12.0,1250.0,15000.0
+TXN-1748,2025-03-08,CardioPulse,Cardiology,Asia-Pacific,Mei Lin,26.0,320.0,8320.0
+TXN-1749,2025-01-12,ImmunoShield,Immunology,Europe,Elena Rostova,13.0,890.0,11570.0
+TXN-1750,2025-09-27,CardioPulse,cardiology  ,Latin America,  mateo silva,74.0,320.0,23680.0
+TXN-1507,2025-01-17,GlucoBalance,Diabetes,Europe,Elena Rostova,53.0,185.0,9805.0
+TXN-1358,2025-11-08,AeroBreathe,Respiratory,Europe,Lucas Weber,51.0,240.0,12240.0
+TXN-1134,2025-04-22,GlucoBalance,Diabetes,Asia-Pacific,Mei Lin,48.0,185.0,8880.0
+TXN-1251,2025-08-21,CardioPulse,Cardiology,Asia-Pacific,Arjun Mehta,84.0,320.0,20160.0
+TXN-1300,2025-04-19,ImmunoShield,Immunology,Asia-Pacific,Mei Lin,27.0,890.0,24030.0
+TXN-1681,2025-10-02,CardioPulse,Cardiology,Europe,Claire Moreau,31.0,320.0,9920.0
+TXN-1337,2025-04-20,CardioPulse,Cardiology,Latin America,Mateo Silva,42.0,320.0,13440.0
+TXN-1156,2025-06-26,GlucoBalance,Diabetes,Latin America,Camila Torres,76.0,185.0,14060.0
+TXN-1529,2025-08-27,AeroBreathe,Respiratory,Asia-Pacific,Mei Lin,45.0,240.0,10800.0
+TXN-1737,2025-01-14,CardioPulse,Cardiology,Europe,Elena Rostova,48.0,320.0,15360.0
+TXN-1098,2025-12-07,GlucoBalance,Diabetes,Asia-Pacific,Kenji Tanaka,130.0,185.0,24050.0
+TXN-1307,2025-11-13,GlucoBalance,Diabetes,Asia-Pacific,Mei Lin,47.0,185.0,8695.0
